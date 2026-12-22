@@ -1,0 +1,28 @@
+<?php
+
+return [
+    'name' => env('APP_NAME', 'SisaBagi'),
+    'env' => env('APP_ENV', 'production'),
+    'debug' => (bool) env('APP_DEBUG', false),
+    'url' => env('APP_URL', 'http://localhost'),
+    'timezone' => env('APP_TIMEZONE', 'Asia/Makassar'),
+    'locale' => env('APP_LOCALE', 'id'),
+    'fallback_locale' => env('APP_FALLBACK_LOCALE', 'en'),
+    'faker_locale' => env('APP_FAKER_LOCALE', 'id_ID'),
+    'cipher' => 'AES-256-CBC',
+    'key' => env('APP_KEY'),
+    'previous_keys' => [
+        ...array_filter(
+            explode(',', env('APP_PREVIOUS_KEYS', ''))
+        ),
+    ],
+    'maintenance' => [
+        'driver' => env('APP_MAINTENANCE_DRIVER', 'file'),
+    ],
+    // Parameter domain SisaBagi (dapat disesuaikan untuk pelaporan kampus)
+    'sisabagi' => [
+        'kampus' => 'UIN Alauddin Makassar (Kampus 2 Samata)',
+        'radius_km' => 2,
+        'estimasi_kg_per_porsi' => 0.35,
+    ],
+];
